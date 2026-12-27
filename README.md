@@ -28,12 +28,6 @@
 - 게임 5종의 최근 5일 기록을 막대그래프로 시각화 (Firebase)
 - [내 커밋](https://github.com/dayeonYou/StarGuide_ByeolAttie/commits?author=mmoyng) · [전체 코드](https://github.com/dayeonYou/StarGuide_ByeolAttie)
 
-## Troubleshooting
-
-- 문제: 외부 서버로 옮긴 뒤 앱 연결 실패 (미해결)
-- 시도: 서버 주소 3회 변경
-- 다음 확인 순서: 서버 실행 → 포트 → 앱 접속 차단 설정
-
 ## Work
 
 - 발주·ERP 이중 입력 자동화: 30분 → 5분 (Excel VBA, 생성형 AI 활용)
