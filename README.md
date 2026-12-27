@@ -23,7 +23,7 @@
 - YOLO 서버 응답 확장: 인식 여부 → 이름, 정확도, 위치
 - [내 커밋](https://github.com/dayeonYou/Peep_medicine_service/commits?author=mmoyng) · [전체 코드](https://github.com/dayeonYou/Peep_medicine_service)
 
-### 별자리 길잡이
+### 별아띠 (별자리 길잡이)
 
 - 게임 5종의 최근 5일 기록을 막대그래프로 시각화 (Firebase)
 - [내 커밋](https://github.com/dayeonYou/StarGuide_ByeolAttie/commits?author=mmoyng) · [전체 코드](https://github.com/dayeonYou/StarGuide_ByeolAttie)
